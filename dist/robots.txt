@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api/admin/
+Sitemap: https://luminary-adventures-tanzania-v2.branddevelopmentamaz.chatgpt.site/sitemap.xml

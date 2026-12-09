@@ -1,0 +1,126 @@
+{
+  "source": "User-supplied LAT Google Drive brand folder",
+  "images": [
+    {
+      "sourceId": "1l4nN4PAPL0G-URp1dimF8LY0c0qE68zh",
+      "sourceName": "Luminary Adventures Tanzania - 63.jpg",
+      "local": "dist/assets/photo-63.webp"
+    },
+    {
+      "sourceId": "1tDG0Mmm6Cj4h6lclcouavcqGLfvZ0jU_",
+      "sourceName": "Luminary Adventures Tanzania - 62.jpg",
+      "local": "dist/assets/photo-62.webp"
+    },
+    {
+      "sourceId": "1yW_DurYDWlpyGdPmxL4iOObXyW97qUvU",
+      "sourceName": "Luminary Adventures Tanzania - 61.jpg",
+      "local": "dist/assets/photo-61.webp"
+    },
+    {
+      "sourceId": "1qsSXSrtLhRvnFamKrBfVC2jrRbPYBeaP",
+      "sourceName": "Luminary Adventures Tanzania - 60.jpg",
+      "local": "dist/assets/photo-60.webp"
+    },
+    {
+      "sourceId": "1XXWZmBh_3vhyKn4lpVRGQpYoe8u8iVH9",
+      "sourceName": "Luminary Adventures Tanzania - 56.jpg",
+      "local": "dist/assets/photo-56.webp"
+    },
+    {
+      "sourceId": "1mgEbzv8WQFB70f4BYrwInvwccAj0KSFC",
+      "sourceName": "Luminary Adventures Tanzania - 54.jpg",
+      "local": "dist/assets/photo-54.webp"
+    },
+    {
+      "sourceId": "1QdhBtpyouGGtL9aeDl-SBgZVaIUSGNjW",
+      "sourceName": "Luminary Adventures Tanzania - 55.jpg",
+      "local": "dist/assets/photo-55.webp"
+    },
+    {
+      "sourceId": "1TiIqbzVa3Q-T49pqj17oiLai7iC2jlMm",
+      "sourceName": "Luminary Adventures Tanzania - 53.jpg",
+      "local": "dist/assets/photo-53.webp"
+    },
+    {
+      "sourceId": "1TdHs9NccA8ghdPbcBHuKNV0zOxJ1lfL5",
+      "sourceName": "Luminary Adventures Tanzania - 52.jpg",
+      "local": "dist/assets/photo-52.webp"
+    },
+    {
+      "sourceId": "1Bd6rSnCR5pMOrt5WXOgVw70y5vfTRyVR",
+      "sourceName": "Luminary Adventures Tanzania - 51.jpg",
+      "local": "dist/assets/photo-51.webp"
+    },
+    {
+      "sourceId": "1Oirv_fU-3kpYncHThXckH6_clW2kSyqY",
+      "sourceName": "Luminary Adventures Tanzania - 50.jpg",
+      "local": "dist/assets/photo-50.webp"
+    },
+    {
+      "sourceId": "1JJ5wlQ-CXykU1Q7XDcp7CLO-CTAAYxgF",
+      "sourceName": "Luminary Adventures Tanzania - 49.jpg",
+      "local": "dist/assets/photo-49.webp"
+    },
+    {
+      "sourceId": "18paqgZOJ7SS_KVyOxcYl201TVy3qCSpA",
+      "sourceName": "Luminary Adventures Tanzania - 48.jpg",
+      "local": "dist/assets/photo-48.webp"
+    },
+    {
+      "sourceId": "1HMNDv8b27B8BtfuwYr40PcXI04b_a9ar",
+      "sourceName": "Luminary Adventures Tanzania - 47.jpg",
+      "local": "dist/assets/photo-47.webp"
+    },
+    {
+      "sourceId": "1N31dVfsYE-KN9LUkGTEr-0exAUuD-lah",
+      "sourceName": "Luminary Adventures Tanzania - 46.jpg",
+      "local": "dist/assets/photo-46.webp"
+    },
+    {
+      "sourceId": "1Fc6-14XlXHW6FYJNjYNlsn-wYyZrPNk9",
+      "sourceName": "Luminary Adventures Tanzania - 45.jpg",
+      "local": "dist/assets/photo-45.webp"
+    },
+    {
+      "sourceId": "1Ji-nUt_pWFODdoM3yrIpjZe4zL25HbD7",
+      "sourceName": "Luminary Adventures Tanzania - 44.jpg",
+      "local": "dist/assets/photo-44.webp"
+    },
+    {
+      "sourceId": "1HMq9IGbQUsHzxYiFnnPWnxijQQ2zcfk2",
+      "sourceName": "Luminary Adventures Tanzania - 42.jpg",
+      "local": "dist/assets/photo-42.webp"
+    },
+    {
+      "sourceId": "1URZf6nGhGvQVg8IUO7AsO1ycjIbtEbNu",
+      "sourceName": "Luminary Adventures Tanzania - 41.jpg",
+      "local": "dist/assets/photo-41.webp"
+    },
+    {
+      "sourceId": "17GH-lBDEJrQFnJ7-3IXeyV4zJGXa9L2Q",
+      "sourceName": "Luminary Adventures Tanzania - 8.jpg",
+      "local": "dist/assets/photo-8.webp"
+    },
+    {
+      "sourceId": "1kuAorKJw5zeKAEK-S8BJs9wUVVcbHbLS",
+      "sourceName": "Luminary Adventures Tanzania - 7.jpg",
+      "local": "dist/assets/photo-7.webp"
+    },
+    {
+      "sourceId": "1m8PkDzaVy5x1yQo09F4h82VQ_rw-iE7i",
+      "sourceName": "Luminary Adventures Tanzania - 3.jpg",
+      "local": "dist/assets/photo-3.webp"
+    },
+    {
+      "sourceId": "1emHJlbpE1dvrX4IAh23w5gK-8jkxK5TB",
+      "sourceName": "Luminary Adventures Tanzania - 2.jpg",
+      "local": "dist/assets/photo-2.webp"
+    }
+  ],
+  "fonts": {
+    "novelin": "1GYXlVKTyCN_U0ZOGTtOjpfea5ar22PcK",
+    "ubuntu": "1ifQGV99I6CqafxBAOPfGikq4ZViTKhx9"
+  },
+  "george": "1GaLXJlTeX71M3bl2PmwsfiEpiKy3LrGX",
+  "logo": "1cTbYYphbjWIcnUPzoMmvPqfNaUFnh5zd"
+}

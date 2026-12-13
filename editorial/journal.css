@@ -1,0 +1,91 @@
+@font-face{font-family:Symbols;src:url(/symbols.woff2)}
+.mi{font:24px/1 Symbols;font-variation-settings:"wght" 300,"FILL" 0,"opsz" 24;display:inline-block;vertical-align:middle;text-transform:none;letter-spacing:0}
+:root{--earth:#44291f;--sand:#ffdea3;--paper:#f9f5f1}
+.lat button,#contents button,.issue button{color:inherit;background:none;cursor:pointer;border:0;padding:10px;font:inherit}
+#site-header.lat{height:96px;position:fixed;padding:0 5%;font-size:14px}
+#site-header.lat.scrolled{height:72px}
+.lat nav,.lat>div,.pager,.end>div,.end>section{display:flex;align-items:center;gap:2vw}
+.lat nav a:hover,.end a:hover{text-decoration:underline}
+.lat .brand img,.end .brand img{width:158px;height:auto}
+.gold,.ink{display:inline-flex;align-items:center;gap:15px;font:500 15px Ubuntu,sans-serif;padding:15px 22px}
+.gold{color:#392319!important;background:var(--sand)}
+.gold:hover{background:#f4be89}
+.ink{padding:10px 0;border-bottom:1px solid}
+.ink:hover{opacity:.8}
+#contents{padding:0;border:none;width:100%;max-width:none;height:100dvh;max-height:none;background:var(--paper);color:var(--earth)}
+#contents[open]{display:grid;grid-template-columns:60% 40%}
+body:has(dialog[open]){overflow:hidden}
+#contents>div{padding:5vh 9vw;overflow:auto}
+#contents button{display:block;margin:0 0 3vh auto}
+#contents nav{margin:3vh 0}
+#contents nav a{display:block;font:clamp(28px,5.3vh,68px)/1.45 Novelin;border-bottom:1px solid #57322533}
+#contents nav a:hover{color:#9c5438}
+#contents aside{position:relative}
+#contents img,.cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
+#contents img:first-child,.cover>img:first-child,.cover>img.on,#contents img.on{opacity:1}
+.issue{background:var(--earth);color:var(--paper)}
+.issue small,#contents small{display:block;text-transform:uppercase;letter-spacing:.2em;font:12px/1.6 Ubuntu;margin-bottom:24px}
+.cover{height:100svh;min-height:640px;position:relative;display:flex;align-items:center;isolation:isolate}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#22140dd9,transparent 90%),linear-gradient(#21120888,transparent 32%,#21120844 75%,#21120899);z-index:1}
+.cover>div{margin:6vh 7% 0;z-index:2}
+.cover h1{font-size:clamp(56px,7.5vw,144px);line-height:1.02;letter-spacing:-.045em}
+.cover p{font-size:clamp(16px,1.35vw,22px);margin:0 0 36px}
+.cover .ink,.begin .ink{margin-left:32px}
+.pager{position:absolute;right:5%;bottom:5%;z-index:2;gap:10px;font-size:14px;letter-spacing:.14em}
+.issue>div,.issue>#atlas,.end{padding:8vw 8%}
+.spread,.guide,.geo{display:grid;grid-template-columns:42% 50%;align-items:center;justify-content:space-between}
+.issue h2,.end h2{font-size:clamp(43px,5vw,95px);line-height:1.07}
+.spread p,.guide p,.collection p{max-width:40ch;font-size:17px}
+.spread aside{position:relative;padding:0 0 15% 16%}
+.spread img,.guide img,.collection img,.stories img,#detail img{width:100%;object-fit:cover;aspect-ratio:4/5}
+.spread img+img{position:absolute;width:50%;bottom:0;left:0;border:7px solid var(--earth)}
+.guide,.stories{background:#f1e4d6;color:var(--earth)}
+.guide img{max-height:580px;object-position:50% 30%}
+.collection>div{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin:4vw 0}
+.collection article:nth-child(2){margin-top:6vw}
+.collection small{margin:22px 0 12px}
+.collection h3,.spread h3{font-size:clamp(30px,2.6vw,50px)}
+.spread h3{margin:50px 0 0}
+#atlas{background:#ebd6be;color:var(--earth)}
+.geo{grid-template-columns:60% 36%;align-items:stretch}
+#paper{position:relative;min-height:540px;background:linear-gradient(#824833ae,#935a41d6),url(/assets/photo-53.webp) center/cover}
+#map{position:absolute;inset:0}
+#mode{position:absolute;top:12px;left:12px;background:var(--earth);color:white;font-size:14px}
+.issue .pin{color:white;text-shadow:0 1px 5px #381706;padding:3px}
+.pin[aria-pressed=true]{color:var(--sand);background:#492514;border-radius:50%}
+#places button{font-size:15px;padding:9px;border-bottom:1px solid #44291f55}
+#places button[aria-pressed=true]{background:var(--earth);color:white}
+#detail img{aspect-ratio:2/1;margin:24px 0 12px}
+#detail h3{margin-bottom:4px}
+#detail a,.stories a{margin:8px 22px 0 0}
+#atlas>p{font-size:13px}
+#atlas>p a{text-decoration:underline}
+.stories img{aspect-ratio:3/1;margin:24px 0}
+.begin{text-align:center}
+.end{border-top:1px solid #ffffff50;background:#352019}
+.end .brand img{filter:brightness(0) invert(1)}
+.end>div{justify-content:space-between;margin:60px 0;align-items:start}
+.end>div a{display:block;margin:6px 0}
+.end>section{border-top:1px solid #ffffff50;padding-top:30px;font-size:14px;flex-wrap:wrap}
+.end span{margin-left:auto}
+@media(max-width:1050px){.lat nav{display:none}.geo{grid-template-columns:54% 43%}.cover h1{font-size:9vw}}
+@media(max-width:760px){
+#site-header.lat{height:76px}.lat .brand img{width:116px}.lat .gold{font-size:13px;padding:10px;gap:4px}
+#contents[open],.spread,.guide,.collection>div,.geo,.end>div{display:block}
+#contents aside{display:none}.cover h1{font-size:11.3vw}.cover small{font-size:10px}.cover p{max-width:32ch}
+.cover .ink,.begin .ink{margin-left:14px}.cover .gold,.cover .ink{font-size:14px;gap:5px}.cover .gold{padding:13px}
+.issue>div,.issue>#atlas,.end{padding:64px 6%}.spread aside,.guide section,.collection article,.geo aside,.end nav{margin:35px 0}
+#paper{min-height:415px}.stories img{aspect-ratio:1.4}.end span{margin:12px 0}.end>section{gap:16px}.end a{overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.skip:not(:focus){visibility:visible;clip-path:inset(100%)}
+.pin b{position:absolute;left:95%;top:6px;font:13px Ubuntu;white-space:nowrap;text-shadow:0 1px 4px #321b11}
+.pin.left b{left:auto;right:95%}
+.pin.up b{top:auto;bottom:95%;left:50%;transform:translateX(-50%)}
+.pin.down b{top:95%;left:50%;transform:translateX(-50%)}
+#detail{margin-top:35px}
+#detail figure{margin:22px 0 0}
+#detail figcaption{font-size:13px}
+#detail img{margin:0}
+@media(max-width:760px){.pin b{font-size:11px}#contents nav a{font-size:clamp(28px,8vw,42px)}}
+#mode{top:auto;bottom:14px}.cover:after{background:linear-gradient(90deg,#22140dcc,transparent 98%),linear-gradient(#211208aa,transparent 32%,#21120855 75%,#21120899)}

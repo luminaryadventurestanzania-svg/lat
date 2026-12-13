@@ -25,6 +25,8 @@ function dimensions(b){
 }
 async function handle(req,env){
  const url=new URL(req.url),p=url.pathname,admin=p==='/admin'||p==='/admin/',api=p==='/api/admin/media'
+ if(p==='/director'||p==='/director/'||p==='/api/director')return insights(req,env,p)
+ if(p==='/api/measure')return count(req,env)
  if(admin||api){
  if(!allowed(req,env)){
  if(admin&&!req.headers.get('oai-authenticated-user-id'))return new Response(null,{status:302,headers:{...privateHeaders,location:'/signin-with-chatgpt?return_to=%2Fadmin'}})

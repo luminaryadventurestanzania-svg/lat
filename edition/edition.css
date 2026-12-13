@@ -56,3 +56,4 @@
 #map .pin b{font-size:11px}
 #paper{min-height:490px}
 }
+.measure-choice{background:none;border:0;border-bottom:1px solid;color:inherit;font:13px Ubuntu;cursor:pointer;padding:10px 0;margin-top:16px;text-align:left}

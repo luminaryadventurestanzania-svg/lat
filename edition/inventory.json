@@ -183,5 +183,105 @@
     "page": "Home",
     "src": "/assets/photo-53.webp",
     "alt": "A line of trees in dusty light"
+  },
+  "serengeti-hero": {
+    "page": "Serengeti",
+    "src": "/assets/photo-61.webp",
+    "alt": "Herds on open grassland"
+  },
+  "serengeti-field": {
+    "page": "Serengeti",
+    "src": "/assets/photo-63.webp",
+    "alt": "Wildebeest in golden grass"
+  },
+  "ngorongoro-hero": {
+    "page": "Ngorongoro",
+    "src": "/assets/photo-45.webp",
+    "alt": "Antelope in dry grass"
+  },
+  "ngorongoro-field": {
+    "page": "Ngorongoro",
+    "src": "/assets/photo-42.webp",
+    "alt": "Antelope in the evening light"
+  },
+  "tarangire-hero": {
+    "page": "Tarangire",
+    "src": "/assets/photo-44.webp",
+    "alt": "Elephant with its trunk raised"
+  },
+  "tarangire-field": {
+    "page": "Tarangire",
+    "src": "/assets/photo-56.webp",
+    "alt": "Two elephants touching trunks"
+  },
+  "lake-manyara-hero": {
+    "page": "Lake Manyara",
+    "src": "/assets/photo-55.webp",
+    "alt": "Flamingos on the water"
+  },
+  "lake-manyara-field": {
+    "page": "Lake Manyara",
+    "src": "/assets/photo-3.webp",
+    "alt": "A monkey looking around a tree"
+  },
+  "kilimanjaro-hero": {
+    "page": "Kilimanjaro",
+    "src": "/assets/photo-60.webp",
+    "alt": "Mountain slopes viewed from above"
+  },
+  "kilimanjaro-field": {
+    "page": "Kilimanjaro",
+    "src": "/assets/photo-52.webp",
+    "alt": "Climber looking across the clouds"
+  },
+  "zanzibar-hero": {
+    "page": "Zanzibar",
+    "src": "/assets/photo-54.webp",
+    "alt": "Turquoise water and coastline"
+  },
+  "zanzibar-field": {
+    "page": "Zanzibar",
+    "src": "/assets/photo-51.webp",
+    "alt": "Beach chairs facing the sea"
+  },
+  "northern-tanzania-hero": {
+    "page": "The Northern Explorer",
+    "src": "/assets/photo-8.webp",
+    "alt": "Lion walking through golden grass"
+  },
+  "northern-tanzania-field": {
+    "page": "The Northern Explorer",
+    "src": "/assets/photo-44.webp",
+    "alt": "Elephant lifting its trunk"
+  },
+  "migration-journey-hero": {
+    "page": "In the Rhythm of the Herds",
+    "src": "/assets/photo-49.webp",
+    "alt": "Zebras crossing a river"
+  },
+  "migration-journey-field": {
+    "page": "In the Rhythm of the Herds",
+    "src": "/assets/photo-62.webp",
+    "alt": "A wildebeest in profile"
+  },
+  "safari-and-zanzibar-hero": {
+    "page": "From Savannah to Sea",
+    "src": "/assets/photo-50.webp",
+    "alt": "Palm trees lining a beach"
+  },
+  "safari-and-zanzibar-field": {
+    "page": "From Savannah to Sea",
+    "src": "/assets/photo-61.webp",
+    "alt": "Herds crossing open grassland"
+  },
+  "family-safari-hero": {
+    "page": "Wild Wonder, Together",
+    "src": "/assets/photo-56.webp",
+    "alt": "Two elephants touching trunks"
+  },
+  "family-safari-field": {
+    "page": "Wild Wonder, Together",
+    "src": "/assets/photo-47.webp",
+    "alt": "A young baboon clinging to its mother"
   }
 }

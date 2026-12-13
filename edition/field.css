@@ -1,0 +1,28 @@
+.field .page-hero{height:73svh}
+.field .page-title{max-width:1100px}
+.field .page-title h1{font-size:clamp(45px,6vw,112px)}
+.field .editorial{grid-template-columns:43% 49%;gap:8%;padding:7vw 8%}
+.field .section-heading h2{font-size:clamp(31px,3.1vw,65px);line-height:1.2}
+.field .editorial p{line-height:1.85}
+.field .editorial .button{max-width:100%;white-space:normal}
+.detail-shot{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;margin-top:32px}
+.field .itinerary summary{font-family:Novelin;font-size:clamp(22px,2vw,39px)}
+.field .itinerary summary span{font:14px Ubuntu;color:#794127}
+.field details[open]{border-bottom:2px solid #8f6043}
+.field #days,.field #resetMap,.points button{font:15px Ubuntu;color:inherit;background:none;border:0;border-bottom:1px solid;padding:13px 9px;cursor:pointer}
+.field #days{background:#583528;color:#fff;border:0;padding:15px 22px}
+.locator{display:grid;grid-template-columns:40% 55%;gap:5%;background:var(--earth);color:var(--paper);padding:6vw 8%;align-items:center}
+.locator .eyebrow,.locator a,.locator #resetMap{color:var(--sand)}
+.locator h2{font-size:clamp(38px,4vw,74px)}
+.locator small{display:block;margin-top:12px;font-size:12px}
+.points button[aria-pressed=true]{color:#43271b;background:var(--sand)}
+#place{min-height:134px;margin:25px 0 0}
+#place a{text-decoration:underline}
+#locatorMap{height:clamp(410px,38vw,700px);background:linear-gradient(#593528bc,#553324bb),url(/assets/photo-53.webp) center/cover}
+#locatorMap button.pin{background:transparent;color:white;border:0;cursor:pointer;padding:6px;text-shadow:0 1px 6px black}
+#locatorMap .pin[aria-pressed=true]{background:var(--earth);color:var(--sand);border-radius:50%}
+#locatorMap .pin b{font:14px Ubuntu;top:10px}
+.related{padding:5vw 8%}
+.related a{display:block;border-top:1px solid #5b3b3166;padding:18px 0;font:clamp(24px,2.5vw,48px) Novelin}
+.related a:after{content:'\f1e1';font:25px Symbols;float:right}
+@media(max-width:850px){.field .editorial,.locator{display:block;padding:52px 7%}.locator>div+div,.field .editorial>div+div{margin-top:36px}.related{padding:42px 7%}.field .page-title h1{font-size:clamp(36px,10vw,64px)}.field .page-title p{font-size:16px}.field .itinerary summary span{min-width:54px}.field .page-hero{min-height:540px}.field .page-title{bottom:45px}}

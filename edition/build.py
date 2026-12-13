@@ -74,3 +74,4 @@ Path('dist/server/index.js').write_text('const slots='+json.dumps(slots)+';\ncon
 print(len(slots),'image slots')
 js=js.replace("figure.innerHTML='<figcaption>LAT collection · '+photo.alt+'</figcaption>'","const caption=document.createElement('figcaption');caption.textContent='LAT collection · '+photo.alt;figure.append(caption)")
 (D/'journal.js').write_text(js)
+exec((E/'field.py').read_text(),{})

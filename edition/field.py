@@ -57,5 +57,11 @@ shutil.copy(E/'field.css',D/'field.css')
 (D/'media.js').write_text((E/'media.js').read_text()+'\n'+(E/'measure.js').read_text())
 (D/'robots.txt').write_text((D/'robots.txt').read_text().replace('Disallow: /admin','Disallow: /director\nDisallow: /api/director\nDisallow: /admin'))
 (E/'inventory.json').write_text(json.dumps(slots,indent=2))
+scope={}
+exec((E/'finish.py').read_text(),scope)
+for route in routes:
+ f=D/route/'index.html'
+ f.write_text(scope['finish'](route,f.read_text(),slots))
+(E/'inventory.json').write_text(json.dumps(slots,indent=2))
 Path('dist/server/index.js').write_text('const slots='+json.dumps(slots)+';\nconst studio='+json.dumps((E/'studio.html').read_text())+';\nconst directorPage='+json.dumps((E/'director.html').read_text())+';\nconst pages='+json.dumps(pages)+';\n'+(E/'insights.mjs').read_text()+'\n'+(E/'server.mjs').read_text())
 print(len(slots),'total slots')

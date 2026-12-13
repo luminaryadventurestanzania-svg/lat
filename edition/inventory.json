@@ -283,5 +283,125 @@
     "page": "Wild Wonder, Together",
     "src": "/assets/photo-47.webp",
     "alt": "A young baboon clinging to its mother"
+  },
+  "lat-wildlife-safaris-1": {
+    "page": "Wildlife, at its own pace",
+    "src": "/assets/photo-8.webp",
+    "alt": "Lion walking through grassland"
+  },
+  "lat-wildlife-safaris-2": {
+    "page": "Wildlife, at its own pace",
+    "src": "/assets/photo-47.webp",
+    "alt": "A young baboon clings to its mother"
+  },
+  "lat-photography-1": {
+    "page": "Follow the light",
+    "src": "/assets/photo-62.webp",
+    "alt": "Wildebeest in warm light"
+  },
+  "lat-photography-2": {
+    "page": "Follow the light",
+    "src": "/assets/photo-53.webp",
+    "alt": "Trees in a veil of dust"
+  },
+  "lat-mountain-adventures-1": {
+    "page": "Above the everyday",
+    "src": "/assets/photo-52.webp",
+    "alt": "Climber looking over clouds"
+  },
+  "lat-mountain-adventures-2": {
+    "page": "Above the everyday",
+    "src": "/assets/photo-41.webp",
+    "alt": "Hiker above a cloudbank"
+  },
+  "lat-coastal-escapes-1": {
+    "page": "Let the coast set the pace",
+    "src": "/assets/photo-51.webp",
+    "alt": "Beach chairs at the water\u2019s edge"
+  },
+  "lat-coastal-escapes-2": {
+    "page": "Let the coast set the pace",
+    "src": "/assets/photo-50.webp",
+    "alt": "Palm trees beside the Indian Ocean"
+  },
+  "lat-a-slower-safari-1": {
+    "page": "The art of a slower safari",
+    "src": "/assets/photo-42.webp",
+    "alt": "Antelopes in late sunlight"
+  },
+  "lat-a-slower-safari-2": {
+    "page": "The art of a slower safari",
+    "src": "/assets/photo-3.webp",
+    "alt": "A monkey looking around a tree"
+  },
+  "lat-migration-without-a-script-1": {
+    "page": "The migration has no script",
+    "src": "/assets/photo-7.webp",
+    "alt": "Wildebeest on open grassland"
+  },
+  "lat-migration-without-a-script-2": {
+    "page": "The migration has no script",
+    "src": "/assets/photo-49.webp",
+    "alt": "Zebras crossing a river"
+  },
+  "lat-safari-and-sea-1": {
+    "page": "Two rhythms, one journey",
+    "src": "/assets/photo-54.webp",
+    "alt": "Clear shallows along the coastline"
+  },
+  "lat-safari-and-sea-2": {
+    "page": "Two rhythms, one journey",
+    "src": "/assets/photo-51.webp",
+    "alt": "Beach chairs at the water\u2019s edge"
+  },
+  "lat-experiences-1": {
+    "page": "Experiences",
+    "src": "/assets/photo-48.webp",
+    "alt": "A lion rests beside an open vehicle"
+  },
+  "lat-experiences-2": {
+    "page": "Experiences",
+    "src": "/assets/photo-8.webp",
+    "alt": "Lion walking through grassland"
+  },
+  "lat-experiences-3": {
+    "page": "Experiences",
+    "src": "/assets/photo-62.webp",
+    "alt": "Wildebeest in warm light"
+  },
+  "lat-experiences-4": {
+    "page": "Experiences",
+    "src": "/assets/photo-52.webp",
+    "alt": "Climber looking over clouds"
+  },
+  "lat-experiences-5": {
+    "page": "Experiences",
+    "src": "/assets/photo-51.webp",
+    "alt": "Beach chairs at the water\u2019s edge"
+  },
+  "lat-about-1": {
+    "page": "About LAT",
+    "src": "/assets/photo-48.webp",
+    "alt": "A lion rests beside an open vehicle"
+  },
+  "lat-about-2": {
+    "page": "About LAT",
+    "src": "/assets/photo-56.webp",
+    "alt": "Elephants meeting trunk to trunk"
+  },
+  "lat-responsible-travel-1": {
+    "page": "Responsible Travel",
+    "src": "/assets/photo-44.webp",
+    "alt": "An elephant lifts its trunk"
+  },
+  "lat-travel-information-1": {
+    "page": "Travel Information",
+    "src": "/assets/photo-46.webp",
+    "alt": "Volcanic ridges above the clouds"
+  },
+  "lat-plan-your-journey-1": {
+    "page": "Plan Your Journey",
+    "src": "/assets/photo-63.webp",
+    "alt": "A lone wildebeest in front of the herd"
   }
 }

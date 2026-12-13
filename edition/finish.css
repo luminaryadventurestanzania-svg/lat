@@ -1,0 +1,51 @@
+.end>div{gap:2vw;flex-wrap:wrap}
+.end nav{min-width:105px}
+.end a:focus-visible,.cover a:focus-visible,.locator button:focus-visible{outline:3px solid #ffdea3}
+.final .page-title h1{font-size:clamp(44px,6.4vw,112px)}
+.final .page-hero{height:70svh;min-height:490px}
+.final .page-title{max-width:1050px}
+.final .editorial{display:grid;grid-template-columns:46% 44%;gap:10%;padding:7vw 8%;align-items:center}
+.final .section-heading h2{font-size:clamp(32px,3.1vw,62px);line-height:1.23}
+.folio{width:100%;aspect-ratio:1.65;object-fit:cover;display:block;margin:36px 0 0}
+.essay .reading{padding:6vw 6%;max-width:1020px}
+.essay .reading p,.final .editorial p{font-size:clamp(17px,1.3vw,21px);line-height:1.85}
+.essay .reading h2{font-size:clamp(30px,3vw,50px)}
+.essay .reading summary{font:clamp(20px,2vw,32px) Novelin;padding:16px 0}
+.essay .reading details[open]{border-color:#6e4734}
+.continue{background:#4b3026;color:#ffdea3;padding:56px 8%}
+.continue a{display:block;font:clamp(32px,4vw,70px) Novelin;color:#fff7ea;margin-top:18px}
+.continue a:hover{text-decoration:underline;text-underline-offset:9px}
+.continue .mi{margin-left:10px}
+.policyGrid{display:grid;grid-template-columns:29% 63%;gap:8%;padding:6vw 8%;align-items:start}
+.policyGrid nav{position:sticky;top:110px}
+.policyGrid nav a{display:block;border-bottom:1px solid #ccb6a1;padding:12px 0}
+.policyGrid .reading{padding:0;margin:0}
+.policyGrid h2{scroll-margin-top:16px}
+.policy .plain-title,.plan .plain-title{border-bottom:1px solid #ccb6a1;background:#efe0ce}
+.policy .reading p{font-size:17px;line-height:1.85}
+.plan .planner-layout{padding:5vw 7%;gap:5vw;grid-template-columns:34% 1fr;align-items:start}
+.plan aside img{width:100%;height:220px;object-fit:cover}
+.plan #planner{background:#fffaf5;padding:clamp(20px,3vw,52px);min-width:0}
+.plan #planner h2{font-size:clamp(28px,2.7vw,44px)}
+.plan #context{background:#f1e4d6;padding:14px;color:#54331f}
+.plan aside .fine{border-top:1px solid #bfa38e;padding-top:22px}
+.plan fieldset,.plan label,.plan .form-grid>*{min-width:0}
+.plan #prepared{scroll-margin-top:95px}
+.plan #prepared textarea{line-height:1.55}
+.plan #send-actions a{flex:1;min-width:165px}
+.plan [hidden]{display:none!important}
+.mapSurface{position:relative}
+#paper .zoomTools,.mapSurface .zoomTools{position:absolute;right:14px;top:54px;display:grid;gap:2px;z-index:2}
+#paper .zoomTools button,.mapSurface .zoomTools button{background:#f9f5f1;color:#44291f;border:none;width:40px;height:40px;cursor:pointer;font:24px Ubuntu;padding:0}
+#paper #country{position:absolute;top:14px;left:14px;background:#452a20;color:#fff;font-size:14px;padding:11px 14px}
+#map.wideArea .pin:not([aria-pressed=true]) b{display:none}
+#locatorMap .maplibregl-ctrl-scale,#map .maplibregl-ctrl-scale{background:#fff4e5d9;color:#44291f;border-color:#44291f}
+.locator small a{text-decoration:underline}
+@media(max-width:900px){.plan .planner-layout,.final .editorial,.policyGrid{display:block;padding:42px 6%}.policyGrid nav{position:static;margin:0 0 40px}.final .editorial>div+div{margin-top:30px}.plan aside img{height:190px}.plan aside ol{margin:0 0 18px}.plan aside{margin-bottom:26px}.essay .reading{padding:54px 7%}.end>div{gap:24px}}
+@media(max-width:600px){.plan .form-grid{display:block}.plan #planner{padding:22px 16px}.plan .planner-layout{padding:32px 4%}.plan aside{padding:0 3%}.final .page-title h1,.final .plain-title h1{font-size:clamp(34px,9.8vw,54px);overflow-wrap:anywhere}.final .page-title p{font-size:16px}.feature .section .card{display:block}.final .editorial .button{white-space:normal}.end nav{margin:22px 0}.end>div{display:block}.plan #send-actions a{min-width:100%}.plan .checks label{min-height:38px}.policyGrid a{overflow-wrap:anywhere}}
+#map.wideArea .pin,#locatorMap.wideArea .pin{padding:2px}
+#map.wideArea .pin .mi,#locatorMap.wideArea .pin .mi{font-size:16px}
+#map.wideArea .pin[aria-pressed=true],#locatorMap .pin[aria-pressed=true]{z-index:2}
+#map.wideArea .pin[aria-pressed=true] b,#locatorMap .pin[aria-pressed=true] b{background:#45291ee6;padding:4px 7px;top:100%;left:50%;right:auto;bottom:auto;transform:translateX(-50%);border-radius:2px;white-space:nowrap;font:13px Ubuntu;color:#fff}
+#map.wideArea .pin[aria-pressed=true] b{top:auto;bottom:100%}
+#locatorMap .pin.left[aria-pressed=true] b{left:auto;right:0;transform:none}

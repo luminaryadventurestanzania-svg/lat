@@ -1,0 +1,187 @@
+{
+  "menu0": {
+    "page": "Navigation",
+    "src": "/assets/photo-42.webp",
+    "alt": "Antelopes grazing in late light"
+  },
+  "menu1": {
+    "page": "Navigation",
+    "src": "/assets/photo-44.webp",
+    "alt": "Elephant with its trunk raised"
+  },
+  "menu2": {
+    "page": "Navigation",
+    "src": "/assets/photo-46.webp",
+    "alt": "Volcanic peaks above the clouds"
+  },
+  "menu3": {
+    "page": "Navigation",
+    "src": "/assets/george.jpg",
+    "alt": "George beside his safari vehicle"
+  },
+  "menu4": {
+    "page": "Navigation",
+    "src": "/assets/photo-47.webp",
+    "alt": "A young baboon clinging to its mother"
+  },
+  "menu5": {
+    "page": "Navigation",
+    "src": "/assets/photo-51.webp",
+    "alt": "Chairs on the beach"
+  },
+  "safaris-1": {
+    "page": "Safaris",
+    "src": "/assets/photo-61.webp",
+    "alt": "Wildebeest scattered across the savannah"
+  },
+  "safaris-2": {
+    "page": "Safaris",
+    "src": "/assets/photo-8.webp",
+    "alt": "A lion striding across grassland"
+  },
+  "safaris-3": {
+    "page": "Safaris",
+    "src": "/assets/photo-49.webp",
+    "alt": "Zebras crossing a river"
+  },
+  "safaris-4": {
+    "page": "Safaris",
+    "src": "/assets/photo-50.webp",
+    "alt": "Palm trees beside the Indian Ocean"
+  },
+  "safaris-5": {
+    "page": "Safaris",
+    "src": "/assets/photo-56.webp",
+    "alt": "Two elephants meeting trunk to trunk"
+  },
+  "destinations-1": {
+    "page": "Destinations",
+    "src": "/assets/photo-53.webp",
+    "alt": "A line of trees in dusty light"
+  },
+  "destinations-2": {
+    "page": "Destinations",
+    "src": "/assets/photo-61.webp",
+    "alt": "Wildebeest scattered across the savannah"
+  },
+  "destinations-3": {
+    "page": "Destinations",
+    "src": "/assets/photo-45.webp",
+    "alt": "Antelope standing in dry grass"
+  },
+  "destinations-4": {
+    "page": "Destinations",
+    "src": "/assets/photo-44.webp",
+    "alt": "Elephant with its trunk raised"
+  },
+  "destinations-5": {
+    "page": "Destinations",
+    "src": "/assets/photo-55.webp",
+    "alt": "Flamingos on the water"
+  },
+  "destinations-6": {
+    "page": "Destinations",
+    "src": "/assets/photo-60.webp",
+    "alt": "Mountain slopes viewed from the air"
+  },
+  "destinations-7": {
+    "page": "Destinations",
+    "src": "/assets/photo-54.webp",
+    "alt": "Aerial view of the coast"
+  },
+  "stories-1": {
+    "page": "Journal",
+    "src": "/assets/photo-42.webp",
+    "alt": "Antelopes grazing in late light"
+  },
+  "stories-2": {
+    "page": "Journal",
+    "src": "/assets/photo-45.webp",
+    "alt": "Antelope standing in dry grass"
+  },
+  "stories-3": {
+    "page": "Journal",
+    "src": "/assets/photo-62.webp",
+    "alt": "Wildebeest in evening light"
+  },
+  "stories-4": {
+    "page": "Journal",
+    "src": "/assets/photo-53.webp",
+    "alt": "A line of trees in dusty light"
+  },
+  "meet-george-1": {
+    "page": "Meet George",
+    "src": "/assets/george.jpg",
+    "alt": "George beside his safari vehicle"
+  },
+  "meet-george-2": {
+    "page": "Meet George",
+    "src": "/assets/photo-2.webp",
+    "alt": "A lion beside an open safari vehicle"
+  },
+  "contact-1": {
+    "page": "Contact",
+    "src": "/assets/photo-41.webp",
+    "alt": "Hiker looking across a blanket of clouds"
+  },
+  "cover": {
+    "page": "Home",
+    "src": "/assets/photo-62.webp",
+    "alt": "Wildebeest in evening light"
+  },
+  "peak": {
+    "page": "Home",
+    "src": "/assets/photo-52.webp",
+    "alt": "Climber above the clouds"
+  },
+  "coast": {
+    "page": "Home",
+    "src": "/assets/photo-54.webp",
+    "alt": "Aerial view of the coast"
+  },
+  "field": {
+    "page": "Home",
+    "src": "/assets/photo-2.webp",
+    "alt": "A lion beside an open safari vehicle"
+  },
+  "lion": {
+    "page": "Home",
+    "src": "/assets/photo-8.webp",
+    "alt": "A lion striding across grassland"
+  },
+  "guide": {
+    "page": "Home",
+    "src": "/assets/george.jpg",
+    "alt": "George beside his safari vehicle"
+  },
+  "north": {
+    "page": "Home",
+    "src": "/assets/photo-56.webp",
+    "alt": "Two elephants meeting trunk to trunk"
+  },
+  "migration": {
+    "page": "Home",
+    "src": "/assets/photo-63.webp",
+    "alt": "Wildebeest on the open plains"
+  },
+  "sea": {
+    "page": "Home",
+    "src": "/assets/photo-50.webp",
+    "alt": "Palm trees beside the Indian Ocean"
+  },
+  "river": {
+    "page": "Home",
+    "src": "/assets/photo-49.webp",
+    "alt": "Zebras crossing a river"
+  },
+  "forest": {
+    "page": "Home",
+    "src": "/assets/photo-3.webp",
+    "alt": "A monkey watching from behind a tree"
+  },
+  "story": {
+    "page": "Home",
+    "src": "/assets/photo-53.webp",
+    "alt": "A line of trees in dusty light"
+  }
+}

@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 import json
-root=Path('dist');errors=[];links=[]
+root=Path('dist/client') if Path('dist/client').exists() else Path('dist');errors=[];links=[]
 class Check(HTMLParser):
  def __init__(self):super().__init__();self.h1=0
  def handle_starttag(self,t,attrs):

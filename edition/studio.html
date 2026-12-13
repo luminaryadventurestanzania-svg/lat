@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Media Studio | Luminary Adventures Tanzania</title>
+<link rel="stylesheet" href="/journal.css"><style>
+@font-face{font-family:Ubuntu;src:url(/assets/ubuntu.ttf)}@font-face{font-family:Novelin;src:url(/assets/novelin.otf)}
+*{box-sizing:border-box}body{margin:0;background:#f9f5f1;color:#44291f;font:16px/1.5 Ubuntu}header{background:#44291f;color:#ffdea3;padding:20px 5%;display:flex;justify-content:space-between;align-items:center}header img{width:146px;filter:brightness(0) invert(1)}a{color:inherit}main{max-width:1360px;margin:auto;padding:36px 5%}h1,h2{font:clamp(32px,4vw,56px) Novelin;margin:0 0 14px}h2{font-size:30px}section{display:grid;grid-template-columns:minmax(220px,30%) 1fr;gap:4vw}select,button,input{font:inherit;color:inherit;width:100%;padding:12px;margin:6px 0 16px;border:1px solid #b3947c;background:white}input[type=range]{padding:0;accent-color:#633e2e}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true],#publish{background:#59392c;color:white}#list{max-height:73vh;overflow:auto}#list button{display:flex;align-items:center;gap:12px;margin:0 0 6px;border:0;text-align:left}#list img{width:70px;height:54px;object-fit:cover}.pair{display:grid;grid-template-columns:1.7fr 1fr;gap:16px}.pair img{display:block;width:100%;height:clamp(190px,21vw,310px);object-fit:cover;margin:8px 0 16px}.pair label{display:block}output{display:block;margin:14px 0;min-height:24px}#status{color:#77391a}small{display:block}article{min-width:0}button:focus-visible{outline:3px solid #ad6021}
+@media(max-width:740px){section{display:block}#list{display:flex;overflow:auto;margin-bottom:22px}#list button{min-width:165px}.pair{gap:10px}.pair img{height:165px}header{font-size:13px}}
+</style></head><body><header><img src="/assets/logo.svg" alt="Luminary Adventures Tanzania"><a href="/" target="_blank">View website <span class="mi">&#xf1e1;</span></a></header>
+<main><h1>Media Studio</h1><p>Choose a page and a photograph. Adjust the focal point in each preview before publishing.</p>
+<section><aside><label>Page<select id="page"></select></label><div id="list"></div></aside>
+<article><h2 id="heading"></h2><div class="pair" id="previews"></div>
+<label>Replace photograph<input id="upload" type="file" accept="image/jpeg,image/webp,image/png"></label><small>JPEG, PNG or WebP up to 15 MB. Previews show representative desktop and phone crops.</small>
+<label>Image description<input id="alt" maxlength="180" required></label>
+<output id="status" role="status"></output><div class="pair"><button id="publish" disabled>Publish photograph</button><button id="restore" disabled>Restore previous</button></div>
+<a href="/signout-with-chatgpt?return_to=%2F" target="_top">Sign out</a></article></section></main>
+<script>
+const $=id=>document.getElementById(id),api='/api/admin/media'
+let data,key,blob,local,serial=0,busy=false
+function status(text){$('status').textContent=text}
+async function call(options){
+ const res=await fetch(api,options),result=await res.json()
+ if(!res.ok)throw Error(result.error)
+ return result
+}
+function src(k){const current=data.images[k]?.current;return current?'/media/'+current.id:data.slots[k].src}
+function controls(){
+ $('publish').disabled=busy||!blob||!$('alt').value.trim()
+ $('restore').disabled=busy||!Object.hasOwn(data.images[key]||{},'previous')
+}
+function select(k){
+ if(busy)return
+ serial++;key=k;blob=null
+ if(local)URL.revokeObjectURL(local)
+ $('heading').textContent=k.replaceAll('-',' ')
+ $('upload').value=''
+ status('')
+ const current=data.images[k]?.current
+ $('alt').value=current?.alt||data.slots[k].alt
+ $('previews').replaceChildren()
+ for(const mode of ['desktop','mobile']){
+ const box=document.createElement('div'),im=new Image(),inputs=[]
+ im.src=src(k);im.alt=mode+' preview';box.textContent=mode==='desktop'?'Desktop':'Mobile';box.append(im)
+ for(const [index,name] of ['Horizontal','Vertical'].entries()){
+ const label=document.createElement('label'),input=document.createElement('input')
+ input.type='range';input.value=current?.[mode][index]??50;input.setAttribute('aria-label',mode+' '+name)
+ inputs.push(input);label.textContent=name;label.append(input);box.append(label)
+ }
+ const move=()=>im.style.objectPosition=inputs.map(i=>i.value+'%').join(' ')
+ inputs.forEach(i=>i.oninput=move);move();$('previews').append(box)
+ }
+ for(const b of $('list').children)b.setAttribute('aria-pressed',b.dataset.key===key)
+ controls()
+}
+function listing(pick){
+ $('list').replaceChildren()
+ for(const [k,v] of Object.entries(data.slots)){
+ if(v.page!==$('page').value)continue
+ const b=document.createElement('button'),img=new Image()
+ img.src=src(k);img.alt='';b.dataset.key=k;b.append(img,k.replaceAll('-',' '));b.onclick=()=>select(k);$('list').append(b)
+ }
+ select(pick||$('list').firstChild.dataset.key)
+}
+$('page').onchange=()=>listing()
+$('alt').oninput=controls
+$('upload').onchange=async()=>{
+ const file=$('upload').files[0],ticket=++serial
+ blob=null;controls()
+ if(!file)return
+ try{
+ if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>15000000)throw Error('Choose a supported image under 15 MB.')
+ status('Preparing your photograph…')
+ const image=await createImageBitmap(file)
+ const scale=Math.min(1,2400/Math.max(image.width,image.height)),c=document.createElement('canvas')
+ c.width=Math.round(image.width*scale);c.height=Math.round(image.height*scale)
+ if(c.width<350||c.height<300)throw Error('Choose a larger image.')
+ c.getContext('2d').drawImage(image,0,0,c.width,c.height);image.close()
+ const converted=await new Promise(done=>c.toBlob(done,'image/jpeg',.88))
+ if(ticket!==serial)return
+ if(!converted||converted.size>5000000)throw Error('Choose a smaller photograph.')
+ blob=converted;if(local)URL.revokeObjectURL(local);local=URL.createObjectURL(blob)
+ document.querySelectorAll('#previews img').forEach(img=>img.src=local)
+ $('alt').value='';status('Preview only. Add a description, then publish.');controls()
+ }catch(e){if(ticket===serial)status(e.message)}
+}
+async function save(action){
+ if(busy||!confirm(action==='restore'?'Restore the previous photograph?':'Publish this photograph to the website?'))return
+ const form=new FormData()
+ form.set('key',key);form.set('action',action);form.set('revision',data.revision)
+ if(action==='publish'){
+ form.set('alt',$('alt').value);form.set('photo',blob,'image.jpg')
+ form.set('crop',JSON.stringify([...document.querySelectorAll('input[type=range]')].map(i=>+i.value)))
+ }
+ busy=true;$('page').disabled=$('upload').disabled=true;controls();status('Saving…')
+ try{
+ data=await call({method:'POST',headers:{'X-LAT-Action':'edit'},body:form})
+ busy=false;listing(key);status(action==='restore'?'Previous photograph restored.':'Photograph published.')
+ }catch(e){status(e.message)}finally{busy=false;$('page').disabled=$('upload').disabled=false;controls()}
+}
+$('publish').onclick=()=>save('publish');$('restore').onclick=()=>save('restore')
+call().then(result=>{
+ data=result
+ const pages=new Set(Object.values(data.slots).map(v=>v.page))
+ for(const p of ['Home',...Array.from(pages).filter(p=>p!=='Home')])$('page').add(new Option(p,p))
+ listing()
+}).catch(e=>status(e.message))
+</script></body></html>
